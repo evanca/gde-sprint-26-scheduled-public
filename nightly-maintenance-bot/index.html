@@ -1,0 +1,328 @@
+
+<!doctype html>
+
+<html>
+<head>
+  <!-- seo:stamped -->
+  <meta name="description" content="Use Antigravity 2.0 Scheduled Tasks to run a maintenance agent on a schedule with no chat open — scan dependencies and regenerate a dated status digest.">
+  <meta name="keywords" content="antigravity, scheduled-tasks, background-agents, automation, reliability-engineering, uncoupled-projects">
+  <meta name="author" content="evanca">
+  <link rel="canonical" href="https://happycode.studio/gde-sprint-26-scheduled-public/nightly-maintenance-bot/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Run a Maintenance Agent on a Schedule with No Open Session">
+  <meta property="og:description" content="Use Antigravity 2.0 Scheduled Tasks to run a maintenance agent on a schedule with no chat open — scan dependencies and regenerate a dated status digest.">
+  <meta property="og:url" content="https://happycode.studio/gde-sprint-26-scheduled-public/nightly-maintenance-bot/">
+  <meta property="og:site_name" content="2026 Agentic Architect Sprint by Google">
+  <meta property="og:image" content="https://happycode.studio/gde-sprint-26-scheduled-public/nightly-maintenance-bot/img/a3113c2f7b417350.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Run a Maintenance Agent on a Schedule with No Open Session">
+  <meta name="twitter:description" content="Use Antigravity 2.0 Scheduled Tasks to run a maintenance agent on a schedule with no chat open — scan dependencies and regenerate a dated status digest.">
+  <meta name="twitter:image" content="https://happycode.studio/gde-sprint-26-scheduled-public/nightly-maintenance-bot/img/a3113c2f7b417350.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Run a Maintenance Agent on a Schedule with No Open Session",
+      "description": "Use Antigravity 2.0 Scheduled Tasks to run a maintenance agent on a schedule with no chat open — scan dependencies and regenerate a dated status digest.",
+      "url": "https://happycode.studio/gde-sprint-26-scheduled-public/nightly-maintenance-bot/",
+      "inLanguage": "en",
+      "keywords": "antigravity, scheduled-tasks, background-agents, automation, reliability-engineering, uncoupled-projects",
+      "author": {
+        "@type": "Person",
+        "name": "evanca"
+      },
+      "isPartOf": {
+        "@type": "Course",
+        "name": "2026 Agentic Architect Sprint by Google",
+        "url": "https://happycode.studio"
+      },
+      "image": "https://happycode.studio/gde-sprint-26-scheduled-public/nightly-maintenance-bot/img/a3113c2f7b417350.png"
+    },
+    {
+      "@type": "HowTo",
+      "name": "Run a Maintenance Agent on a Schedule with No Open Session",
+      "description": "Use Antigravity 2.0 Scheduled Tasks to run a maintenance agent on a schedule with no chat open — scan dependencies and regenerate a dated status digest.",
+      "totalTime": "PT39M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Prepare Antigravity 2.0"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Assemble the Workspace"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "See the Gap: Maintenance Nobody Runs"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Build the Maintenance Routine"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Run It Once, Unattended"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Drive It with the Agent"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 7,
+          "name": "Schedule It (Uncoupled)"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 8,
+          "name": "Verify"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 9,
+          "name": "Congratulations"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "2026 Agentic Architect Sprint by Google",
+          "item": "https://happycode.studio"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Run a Maintenance Agent on a Schedule with No Open Session",
+          "item": "https://happycode.studio/gde-sprint-26-scheduled-public/nightly-maintenance-bot/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+  <style id="cl-prompt-plain">
+    /* Render ```text blocks (prompts, trees) as plain monospace, not syntax-colored. */
+    pre code[class*="language-text"] span { color: inherit !important; background: transparent !important; font-weight: inherit !important; font-style: inherit !important; }
+  </style>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QVZ48SGNV9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-QVZ48SGNV9');
+  </script>
+
+  <meta name="viewport" content="width=device-width, minimum-scale=1.0, initial-scale=1.0, user-scalable=yes">
+  <meta name="theme-color" content="#4F7DC9">
+  <meta charset="UTF-8">
+  <title>Run a Maintenance Agent on a Schedule with No Open Session</title>
+  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Source+Code+Pro:400|Roboto:400,300,400italic,500,700|Roboto+Mono">
+  <link rel="stylesheet" href="//fonts.googleapis.com/icon?family=Material+Icons">
+  <link rel="stylesheet" href="https://storage.googleapis.com/claat-public/codelab-elements.css">
+  <style>
+    .success {
+      color: #1e8e3e;
+    }
+    .error {
+      color: red;
+    }
+  </style>
+</head>
+<body>
+  <google-codelab-analytics gaid="UA-49880327-14"></google-codelab-analytics>
+  <google-codelab codelab-gaid=""
+                  id="nightly-maintenance-bot"
+                  title="Run a Maintenance Agent on a Schedule with No Open Session"
+                  environment="web"
+                  feedback-link="https://github.com/evanca/gde-sprint-26-scheduled-public/issues">
+    
+      <google-codelab-step label="Introduction" duration="3">
+        <p>This codelab is part of the <strong>2026 Agentic Architect Sprint by Google</strong>, and the start of its automation arc. Earlier codelabs controlled an agent you were watching, in a live session. This one runs an agent <strong>you are not watching at all</strong>: a nightly maintenance job that fires on a timer, with no chat session open and no prompting from you.</p>
+<p>You will build an <strong>uncoupled project</strong> — a status page with a dependency and advisory manifest and a changelog — and a maintenance routine that scans it, regenerates a dated status digest, and prepends a changelog entry. Then you will put that routine on a recurring <strong>schedule</strong> in the <strong>Antigravity 2.0</strong> app: a native <strong>Scheduled Task</strong> that fires on a timer and maintains the project unattended, while you are doing something else.</p>
+<aside class="special"><p> The native path is an Antigravity 2.0 <strong>Scheduled Task</strong>, created from the <strong>Scheduled Tasks</strong> panel: click <strong>＋ New</strong>, then give the task a <strong>Name</strong>, a <strong>Project</strong>, a <strong>Schedule</strong> (a cadence such as <em>Daily</em> and a time), and a <strong>Prompt</strong>, and click <strong>Add Scheduled Task</strong>. The agent launches in the background on that schedule, and the resulting conversation appears in your sidebar like any other run. </p>
+</aside>
+<aside class="warning"><p> Scheduled-task agents are fixed to <strong>Gemini 3.5 Flash</strong> — the New Scheduled Task dialog says so plainly: &#34;All scheduled tasks run as Flash.&#34; The schedule fires while the Antigravity app is running as the host, so you do not need an open chat or editor session on the project — but design the scheduled prompt to be <strong>self-contained</strong> so it does not depend on you being there. </p>
+</aside>
+<h2 is-upgraded>What You Will Build</h2>
+<ul>
+<li>A pure <strong>maintenance routine</strong> (<code>js/maintain.js</code>): scan → health → digest → changelog.</li>
+<li>A <strong>runner</strong> (<code>maintain.mjs</code>) that runs once, writes <code>reports/<date>-digest.md</code>, and prepends a <code>CHANGELOG.md</code> entry — the dated artifacts left for review.</li>
+<li>An Antigravity 2.0 <strong>Scheduled Task</strong> (from the Scheduled Tasks panel) that runs the maintenance prompt on a recurring schedule with no chat session open.</li>
+</ul>
+<h2 is-upgraded>What You Will Learn</h2>
+<ul>
+<li>How a &#34;run once, exit&#34; routine is the shape a scheduler needs.</li>
+<li>How an uncoupled project is maintained by an agent on a timer, outside any chat.</li>
+<li>How to leave dated, reviewable artifacts instead of an open session.</li>
+<li>How to schedule the run natively with an Antigravity 2.0 Scheduled Task — a recurring cadence, a project, and a self-contained prompt.</li>
+<li>How to unit-test the maintenance logic deterministically, offline.</li>
+</ul>
+<h2 is-upgraded>Cost and Scope</h2>
+<p>The maintenance routine is pure functions tested offline with <code>node --test</code> — no agent run or network needed to verify it. The scheduled agent run is a short, bounded demonstration.</p>
+<p>Target duration: <strong>35–45 minutes</strong>.</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Prepare Antigravity 2.0" duration="4">
+        <p>Download and install the <strong>Antigravity 2.0</strong> desktop app from <code>antigravity.google/download</code>, then open it and sign in through the app&#39;s onboarding flow with your Google Account (or your organization&#39;s account).</p>
+<p>Confirm the one local prerequisite — Node is used only for the &#34;run once&#34; sanity check and the offline tests; the recurring run is handled natively by Antigravity Scheduled Tasks, so you do not need an OS scheduler:</p>
+<pre><code language="language-bash" class="language-bash">node --version    # Node.js 20+
+</code></pre>
+<aside class="special"><p> Antigravity&#39;s app, CLI, and SDK evolve quickly. If a command name, menu, or field label differs from this codelab, trust the app and the current docs at <code>antigravity.google/docs/command</code> — the concepts here (a self-contained prompt on a recurring schedule) carry over regardless of the exact labels. </p>
+</aside>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Assemble the Workspace" duration="3">
+        <p>The kit lives in <code>workspace/</code>. Pull down just that folder with a sparse checkout, then open it in the Antigravity 2.0 app (<strong>Open Folder</strong> → select the <code>workspace</code> folder):</p>
+<pre><code language="language-bash" class="language-bash">git clone --no-checkout --depth 1 https://github.com/evanca/gde-sprint-26-scheduled-public.git
+cd gde-sprint-26-scheduled-public
+git sparse-checkout init --cone
+git sparse-checkout set workspace
+git checkout
+cd workspace
+</code></pre>
+<p>Confirm the baseline. The status page and manifest are valid; the maintenance tests are intentionally <strong>red</strong> until you build the routine:</p>
+<pre><code language="language-bash" class="language-bash">node verify.mjs        # Static verification passed.
+node --test            # some FAIL — the maintenance logic is a stub
+</code></pre>
+<p>The maintenance logic lives in <code>js/maintain.js</code> (pure, no I/O). The runner is <code>maintain.mjs</code>; the status page reads <code>data/manifest.json</code>.</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="See the Gap: Maintenance Nobody Runs" duration="3">
+        <p>Serve the status page and look at it:</p>
+<pre><code language="language-bash" class="language-bash">python3 -m http.server 8000   # open http://localhost:8000/ , then stop it
+</code></pre>
+<p>The project actually has problems — a high-severity advisory on <code>marked</code>, a moderate one on <code>lodash</code>, three outdated dependencies — but the starter&#39;s maintenance logic is a stub, so the page reports <strong>Healthy</strong> and the changelog is empty. This is the maintenance that never gets run: nobody is in the loop and nothing is on a schedule. That is the gap you will close.</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Build the Maintenance Routine" duration="8">
+        <p>Open <code>js/maintain.js</code> (a stub) and implement the routine from the briefs in <code>tasks/*.md</code>:</p>
+<ul>
+<li><code>scan(manifest)</code> → <code>{ total, outdated, advisories, upToDate, counts }</code> (outdated when <code>current !== latest</code>; advisories from any <code>advisory</code> entry).</li>
+<li><code>health(report)</code> → <code>action-needed</code> (any high), <code>attention</code> (outdated or moderate), else <code>healthy</code>.</li>
+<li><code>bySeverity</code>, <code>buildDigest(report, date)</code>, <code>changelogEntry(report, date)</code>.</li>
+</ul>
+<p>You can author it yourself or ask the Antigravity 2.0 agent:</p>
+<pre><code language="language-text" class="language-text">Read every brief in tasks/. Implement js/maintain.js: scan(manifest) for outdated deps (current !== latest) and advisories (counted by severity); health(report); buildDigest(report, date) as dated Markdown; changelogEntry(report, date) as one newest-first entry. Keep the module pure (no fs). Run `node --test` until all tests pass; do not weaken the tests.
+</code></pre>
+<p>Confirm the routine is green, then reload the status page — it now shows the advisories, the outdated rows, and an <strong>Action needed</strong> banner:</p>
+<pre><code language="language-bash" class="language-bash">node --test            # all maintenance tests pass
+</code></pre>
+<p class="image-container"><img alt="The status page after the routine is built: outdated rows, high and moderate advisories, and an Action needed banner" src="img/a3113c2f7b417350.png"></p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Run It Once, Unattended" duration="4">
+        <p>The runner is the uncoupled job: it reads the manifest, writes a dated digest, and prepends a changelog entry — then exits. Run it:</p>
+<pre><code language="language-bash" class="language-bash">node maintain.mjs --date=2026-06-14
+</code></pre>
+<pre><code language="language-text" class="language-text">Nightly maintenance complete for 2026-06-14: 5 deps, 3 outdated, 2 advisories. Wrote ./reports/2026-06-14-digest.md.
+</code></pre>
+<p>Look at the dated artifacts it left for review — no session stayed open; the work is on disk:</p>
+<pre><code language="language-bash" class="language-bash">cat reports/2026-06-14-digest.md
+head -n 8 CHANGELOG.md
+</code></pre>
+<p class="image-container"><img alt="The runner executing once and exiting, then the dated digest and the prepended changelog entry it left behind" src="img/a88a77fe3ed82f11.gif"></p>
+<p>That &#34;run once and exit, leaving artifacts&#34; shape is exactly what a scheduler needs: nothing to attend, nothing left running, a dated record of what happened.</p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Drive It with the Agent" duration="4">
+        <p>The runner is deterministic. To do the same work <em>agentically</em>, ask the Antigravity 2.0 agent to perform the routine. In the app&#39;s chat, give it a <strong>self-contained</strong> instruction — do not assume the agent reads a context file:</p>
+<pre><code language="language-text" class="language-text">Run the nightly maintenance routine for this project, then stop:
+1. Scan data/manifest.json for outdated deps (current !== latest) and any advisories.
+2. Write reports/&lt;today&#39;s date&gt;-digest.md with the counts, overall health, and the advisory and outdated lists.
+3. Prepend a dated entry to CHANGELOG.md (newest first) summarizing the run.
+The deterministic implementation is maintain.mjs (logic in js/maintain.js) — prefer running it (`node maintain.mjs --date=&lt;date&gt;`) as the source of truth for the format.
+Do not modify application code and do not ask for confirmation.
+</code></pre>
+<p>The agent runs the routine and leaves the same dated artifacts on disk. This is the prompt you will hand to the scheduler next — proving it works interactively first means the scheduled run has nothing new to surprise you with.</p>
+<p class="image-container"><img alt="The Antigravity 2.0 agent running the self-contained maintenance instruction and writing the dated artifacts" src="img/b2659576c5e51cda.png"></p>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Schedule It (Uncoupled)" duration="5">
+        <p>Now make it run on a recurring schedule with no chat session open. Open the <strong>Scheduled Tasks</strong> panel and click <strong>＋ New</strong>. In the <strong>New Scheduled Task</strong> dialog, fill in:</p>
+<ul>
+<li><strong>Name</strong> — <code>Nightly maintenance</code> (Antigravity derives a task id from it).</li>
+<li><strong>Project</strong> — the project you opened (the maintenance kit).</li>
+<li><strong>Schedule</strong> — a cadence and a time, for example <strong>Daily</strong> around <strong>8:00 PM</strong>.</li>
+<li><strong>Prompt</strong> — the <strong>same self-contained instruction</strong> you ran above:</li>
+</ul>
+<pre><code language="language-text" class="language-text">Run the nightly maintenance routine: scan data/manifest.json for outdated deps and advisories, write reports/&lt;today&#39;s date&gt;-digest.md, and prepend a dated CHANGELOG.md entry. Run `node maintain.mjs --date=&lt;today&#39;s date&gt;` as the source of truth. Do not modify application code and do not ask for confirmation.
+</code></pre>
+<p class="image-container"><img alt="The New Scheduled Task dialog: Name, Project, a Daily schedule, and the self-contained maintenance prompt; the dialog notes that all scheduled tasks run as Flash" src="img/9b2ec430eee8c6ae.png"></p>
+<p>Click <strong>Add Scheduled Task</strong>. The task appears in the panel with an on/off toggle — registered, enabled, and waiting for its time:</p>
+<p class="image-container"><img alt="The saved Scheduled Task in the panel: &amp;ldquo;Nightly maintenance — Daily around 8:00 PM&amp;rdquo;, enabled" src="img/1dec7594b96a0bd6.png"></p>
+<p>It now fires on that schedule with no chat session open, launching the agent in the background; each run&#39;s conversation appears in your <strong>sidebar</strong> as the audit trail — an <strong>uncoupled</strong> project, maintained by a scheduled agent.</p>
+<aside class="special"><p> Because the scheduled prompt embeds the full routine, it does not depend on the agent reading a project context file or on you being present. A scheduled run is just your instruction, fired on a timer — keep it self-contained and idempotent (re-running for the same date overwrites that day&#39;s digest). </p>
+</aside>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Verify" duration="3">
+        <p>The maintenance logic is verified deterministically, with no agent, by feeding the manifest through <code>scan</code> / <code>health</code> / <code>buildDigest</code> / <code>changelogEntry</code>:</p>
+<pre><code language="language-bash" class="language-bash">node --test            # scan / health / digest / changelog tests pass
+node verify.mjs        # manifest + project static checks pass
+</code></pre>
+<p class="image-container"><img alt="The offline maintenance tests passing — the routine verified without an agent" src="img/f0a5e8ef930f2a57.gif"></p>
+<p>Re-run the bot for another date and confirm it leaves a fresh dated digest and a new changelog entry — the same work the Scheduled Task does each time it fires:</p>
+<pre><code language="language-bash" class="language-bash">node maintain.mjs --date=2026-06-15
+ls reports/
+</code></pre>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="Congratulations" duration="2">
+        <p>You built an uncoupled project and an agent that maintains it on a schedule, with no chat session open: a routine that scans dependencies and advisories, regenerates a dated status digest, and records the run in a changelog — fired on a recurring schedule by an Antigravity 2.0 <strong>Scheduled Task</strong>.</p>
+<p>You learned:</p>
+<ul>
+<li>A &#34;run once, exit&#34; routine is the shape a scheduler needs.</li>
+<li>An uncoupled project is maintained by an agent on a timer, leaving dated artifacts instead of an open session.</li>
+<li>An Antigravity 2.0 Scheduled Task triggers the run unattended on a recurring schedule (Daily at a set time), with no open chat — running as Gemini 3.5 Flash.</li>
+<li>A scheduled prompt must be self-contained: it is just your instruction, fired on a timer.</li>
+</ul>
+<p><strong>Portability:</strong> the native path is the Antigravity 2.0 Scheduled Task. The same &#34;run once, leave artifacts&#34; shape also works with any external scheduler (cron, launchd, CI, or a cloud scheduler) invoking <code>node maintain.mjs</code> — only the trigger changes, not the routine.</p>
+
+
+      </google-codelab-step>
+    
+  </google-codelab>
+
+  <script src="https://storage.googleapis.com/claat-public/native-shim.js"></script>
+  <script src="https://storage.googleapis.com/claat-public/custom-elements.min.js"></script>
+  <script src="https://storage.googleapis.com/claat-public/prettify.js"></script>
+  <script src="https://storage.googleapis.com/claat-public/codelab-elements.js"></script>
+  <script src="//support.google.com/inapp/api.js"></script>
+
+</body>
+</html>

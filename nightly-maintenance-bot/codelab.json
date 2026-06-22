@@ -1,0 +1,32 @@
+{
+  "environment": "web",
+  "format": "html",
+  "prefix": "https://storage.googleapis.com",
+  "mainga": "UA-49880327-14",
+  "updated": "2026-06-22T21:47:25+03:00",
+  "id": "nightly-maintenance-bot",
+  "duration": 39,
+  "title": "Run a Maintenance Agent on a Schedule with No Open Session",
+  "authors": "evanca",
+  "summary": "Use Antigravity 2.0 Scheduled Tasks to run a maintenance agent on a schedule with no chat open — scan dependencies and regenerate a dated status digest.",
+  "source": "/Users/ivanna/StudioProjects/2026 The Agentic Architect Sprint by Google/codelab-08-nightly-maintenance-bot/codelab.md",
+  "theme": "",
+  "status": [
+    "draft"
+  ],
+  "category": [
+    "antigravity",
+    "web"
+  ],
+  "tags": [
+    "antigravity",
+    "automation",
+    "background-agents",
+    "reliability-engineering",
+    "scheduled-tasks",
+    "uncoupled-projects",
+    "web"
+  ],
+  "feedback": "https://github.com/evanca/gde-sprint-26-scheduled-public/issues",
+  "url": "nightly-maintenance-bot"
+}
